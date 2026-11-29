@@ -1,10 +1,10 @@
 # 🦃 The Leftover Oracle
 
-Leftover Oracle is a personal cooking agent that runs on a Fly.io Sprite. Tell it what's left in the fridge and it writes a recipe in the voice of a stubborn Thanksgiving uncle — and remembers the dishes you hated, so it never serves them again.
+Leftover Oracle is a personal cooking agent that runs on a Fly.io Sprite. Tell it what's left in the fridge and it writes a recipe in the voice of a stubborn Thanksgiving uncle and remembers the dishes you hated, so it never serves them again.
 
 ## What it does
 
-1. You type what's in the fridge: `turkey, mashed potatoes, cranberry sauce`
+1. You type what's in the fridge: e.g `turkey, mashed potatoes, cranberry sauce`
 2. It invents a recipe in that voice, with a dish name, a verdict, steps, and a warning.
 3. It **remembers what you hated** — in `memory.json` locally, and in Pinecone if that connector is added — and never suggests it again.
 4. It saves every recipe as a card in `recipes/`, and uploads it to Box if that connector is added.
