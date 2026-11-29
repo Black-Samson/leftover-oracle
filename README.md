@@ -6,7 +6,7 @@ Leftover Oracle is a personal cooking agent that runs on a Fly.io Sprite. Tell i
 
 1. You type what's in the fridge: e.g `turkey, mashed potatoes, cranberry sauce`
 2. It invents a recipe in that voice, with a dish name, a verdict, steps, and a warning.
-3. It **remembers what you hated** — in `memory.json` locally, and in Pinecone if that connector is added — and never suggests it again.
+3. It **remembers what you hated** in `memory.json` locally, and in Pinecone if that connector is added — and never suggests it again.
 4. It saves every recipe as a card in `recipes/`, and uploads it to Box if that connector is added.
 5. If no AI connector is ready yet, it falls back to a built-in recipe template, so the page still works.
 
